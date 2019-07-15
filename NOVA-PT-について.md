@@ -2,7 +2,7 @@
 
 ## 作品概要
 ### タイトル
-NOVA ~Primitive Traveler~
+NOVA -Primitive Traveler-
 ### テーマ
 宇宙探査
 ### コンセプト
