@@ -1,7 +1,8 @@
 ### NOVA PT に関する情報共有用Wikiです
 
 ## 作品概要
-
+### タイトル
+NOVA ~Primitive Traveler~
 ### テーマ
 宇宙探査
 ### コンセプト
